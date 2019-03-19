@@ -2,6 +2,10 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_7 | Mongor (Poru)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_7M.jpg" height="40"> |
+| sm_6 | Geloe (Daan)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_6M.jpg" height="40"> |
+| sm_5 | Cáñamo (Kurwen)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_5M.jpg" height="40"> |
+| sm_4 | Kirmli (Kurwen)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_4M.jpg" height="40"> |
 | sm_3 | Gregor (Kurwen)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_3M.jpg" height="40"> |
 | sm_2 | Daan (Daan)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_2M.jpg" height="40"> |
 | sm_1 | Bradley (Zaiked) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_1M.jpg" height="40"> |

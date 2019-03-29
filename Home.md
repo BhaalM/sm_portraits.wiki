@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_8 | Eowade (Danowl) | | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_78.jpg" height="40"> |
 | sm_7 | Mongor (Poru)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_7M.jpg" height="40"> |
 | sm_6 | Geloe (Daan)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_6M.jpg" height="40"> |
 | sm_5 | Cáñamo (Kurwen)      | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_5M.jpg" height="40"> |

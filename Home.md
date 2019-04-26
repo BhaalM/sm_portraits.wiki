@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_19 | Rellsham (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_19M.jpg" height="40"> |
 | sm_18 | Reinahrd (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_18M.jpg" height="40"> |
 | sm_17 | Quarrel (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_17M.jpg" height="40"> |
 | sm_16 | Phineas (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_16M.jpg" height="40"> |

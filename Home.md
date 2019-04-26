@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_13 | Hazz (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_13M.jpg" height="40"> |
 | sm_12 | Elsara (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_12M.jpg" height="40"> |
 | sm_11 | Eowade (Danowl) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_11M.jpg" height="40"> |
 | sm_10 | Naila (Kyone) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_10M.jpg" height="40"> |

@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_23 | Val (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_23M.jpg" height="40"> |
+| sm_22 | Hojaveloz de Telflamm (Hojaveloz) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_22M.jpg" height="40"> |
 | sm_21 | Eriannor (Celyuz) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_21M.jpg" height="40"> |
 | sm_20 | Vildiara (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_20M.jpg" height="40"> |
 | sm_19 | Rellsham (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_19M.jpg" height="40"> |

@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_24 | Aethelwyne (lyre74) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_24M.jpg" height="40"> |
 | sm_23 | Val (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_23M.jpg" height="40"> |
 | sm_22 | Hojaveloz de Telflamm (Hojaveloz) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_22M.jpg" height="40"> |
 | sm_21 | Eriannor (Celyuz) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_21M.jpg" height="40"> |

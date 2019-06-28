@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_26 | Drum (--Tymora--) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_26M.jpg" height="40">
 | sm_25 | Santino (rodb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_25M.jpg" height="40"> |
 | sm_24 | Aethelwyne (lyre74) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_24M.jpg" height="40"> |
 | sm_23 | Val (TanisHAnderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_23M.jpg" height="40"> |

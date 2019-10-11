@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_36 | Angela Benders (Erednor) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_36M.jpg" height="40"> |
 | sm_35 | Laydan (SirLance) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_35M.jpg" height="40"> |
 | sm_34 | Tess (Jano) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_34M.jpg" height="40"> |
 | sm_33 | Deilara Filolunar (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_33M.jpg" height="40"> |

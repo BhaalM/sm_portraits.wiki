@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_39 | Hers (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_39M.jpg" height="40"> |
 | sm_38 | Sannish (QM-Savras) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_38M.jpg" height="40"> |
 | sm_37 | Bardin Bardinson (cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_37M.jpg" height="40"> |
 | sm_36 | Angela Benders (Erednor) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_36M.jpg" height="40"> |

@@ -2,6 +2,9 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_44 | Mornëi (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_43M.jpg" height="40"> |
+| sm_43 | Zeir Rik (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_43M.jpg" height="40"> |
+| sm_42 | Umeris (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_42M.jpg" height="40"> |
 | sm_41 | Ingwe Pactoscuro (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_41M.jpg" height="40"> |
 | sm_40 | Julen Milsitios (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_40M.jpg" height="40"> |
 | sm_39 | Hers (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_39M.jpg" height="40"> |

@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_50 | Budd (Khlid) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_50M.jpg" height="40"> |
 | sm_49 | Namora Grinwell (SirLance) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_49M.jpg" height="40"> |
 | sm_48 | Elvewyn (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_48M.jpg" height="40"> |
 | sm_47 | Maelik (Bott17) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_47M.jpg" height="40"> |

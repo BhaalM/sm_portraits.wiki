@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_54 | Sariel (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_54M.jpg" height="40"> |
+| sm_53 | Iona (Lyre4974) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_53M.jpg" height="40"> |
 | sm_52 | Karierto (Fibrizo) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_52M.jpg" height="40"> |
 | sm_51 | Korissa (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_51M.jpg" height="40"> |
 | sm_50 | Budd (Khlid) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_50M.jpg" height="40"> |

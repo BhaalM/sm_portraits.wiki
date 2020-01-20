@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_56 | Goinar (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_56M.jpg" height="40"> |
+| sm_55 | Molnar (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_55M.jpg" height="40"> |
 | sm_54 | Sariel (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_54M.jpg" height="40"> |
 | sm_53 | Iona (Lyre4974) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_53M.jpg" height="40"> |
 | sm_52 | Karierto (Fibrizo) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_52M.jpg" height="40"> |

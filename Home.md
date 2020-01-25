@@ -2,6 +2,10 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_60 | Davkul (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_60M.jpg" height="40"> |
+| sm_59 | Melbirith (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_59M.jpg" height="40"> |
+| sm_58 | Tybalt (Forigirl) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_58M.jpg" height="40"> |
+| sm_57 | Mot (Syrem) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_57M.jpg" height="40"> |
 | sm_56 | Goinar (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_56M.jpg" height="40"> |
 | sm_55 | Molnar (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_55M.jpg" height="40"> |
 | sm_54 | Sariel (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_54M.jpg" height="40"> |

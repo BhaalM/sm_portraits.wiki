@@ -2,6 +2,12 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_67 | Katherine (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_67M.jpg" height="40"> |
+| sm_66 | Kaleb Surcavientos (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_66M.jpg" height="40"> |
+| sm_65 | Timglitim (Kurwen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_65M.jpg" height="40"> |
+| sm_64 | Buganvilla (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_64M.jpg" height="40"> |
+| sm_63 | Biagrin el Cabezalimón (Lajarriak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_63M.jpg" height="40"> |
+| sm_62 | Violeta (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_62M.jpg" height="40"> |
 | sm_61 | Altris (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_61M.jpg" height="40"> |
 | sm_60 | Davkul (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_60M.jpg" height="40"> |
 | sm_59 | Melbirith (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_59M.jpg" height="40"> |

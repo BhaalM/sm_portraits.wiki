@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_69 | Iria Marwen (SirLance) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_69M.jpg" height="40"> |
 | sm_68 | Ramnhein (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_68M.jpg" height="40"> |
 | sm_67 | Katherine (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_67M.jpg" height="40"> |
 | sm_66 | Kaleb Surcavientos (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_66M.jpg" height="40"> |

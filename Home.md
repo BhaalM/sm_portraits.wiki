@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_73 | Rowen (SirLance) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_73M.jpg" height="40"> |
+| sm_72 | Zalir (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_72M.jpg" height="40"> |
 | sm_71 | Anfissa Raynor (Gunak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_71M.jpg" height="40"> |
 | sm_70 | Kora (Celes) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_70M.jpg" height="40"> |
 | sm_69 | Iria Marwen (SirLance) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_69M.jpg" height="40"> |

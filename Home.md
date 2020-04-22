@@ -2,6 +2,9 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_76 | Vulvayn (Khlid) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_76M.jpg" height="40"> |
+| sm_75 | Brenn (Khlid) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_75M.jpg" height="40"> |
+| sm_74 | Zekryn Jhalavar (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_74M.jpg" height="40"> |
 | sm_73 | Rowen (SirLance) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_73M.jpg" height="40"> |
 | sm_72 | Zalir (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_72M.jpg" height="40"> |
 | sm_71 | Anfissa Raynor (Gunak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_71M.jpg" height="40"> |

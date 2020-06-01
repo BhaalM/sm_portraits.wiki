@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_77 | Thror (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_77M.jpg" height="40"> |
 | sm_76 | Vulvayn (Khlid) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_76M.jpg" height="40"> |
 | sm_75 | Brenn (Khlid) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_75M.jpg" height="40"> |
 | sm_74 | Zekryn Jhalavar (Pressplay) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_74M.jpg" height="40"> |

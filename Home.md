@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_80 | Jennefer (Celes) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_80M.jpg" height="40"> |
 | sm_79 | Dana (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_79M.jpg" height="40"> |
 | sm_78 | Seda (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_78M.jpg" height="40"> |
 | sm_77 | Thror (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_77M.jpg" height="40"> |

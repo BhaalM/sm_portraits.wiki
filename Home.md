@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_83 | Allysalia (Adamnath) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_83M.jpg" height="40"> |
 | sm_82 | Zalcor (Rasechimba) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_82M.jpg" height="40"> |
 | sm_81 | Lussúre (Adamnath) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_81M.jpg" height="40"> |
 | sm_80 | Jennefer (Celes) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_80M.jpg" height="40"> |

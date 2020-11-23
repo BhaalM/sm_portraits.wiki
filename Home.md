@@ -1,7 +1,7 @@
 Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
-| :---: | :---: | :---: |ç
+| :---: | :---: | :---: |
 | sm_85 | Vetra (Estoico) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_85M.jpg" height="40"> |
 | sm_84 | Krugall (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_84M.jpg" height="40"> |
 | sm_83 | Allysalia (Adamnath) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_83M.jpg" height="40"> |

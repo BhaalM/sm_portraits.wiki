@@ -2,6 +2,9 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_88 | Alderwin (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_88M.jpg" height="40"> |
+| sm_87 | Ransell (Redron) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_87M.jpg" height="40"> |
+| sm_86 | Delor Kensbane (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_86M.jpg" height="40"> |
 | sm_85 | Vetra (Estoico) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_85M.jpg" height="40"> |
 | sm_84 | Krugall (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_84M.jpg" height="40"> |
 | sm_83 | Allysalia (Adamnath) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_83M.jpg" height="40"> |

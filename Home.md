@@ -2,6 +2,10 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_91 | Frànsico (Kurwen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_92M.jpg" height="40"> |
+| sm_91 | Mariam (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_91M.jpg" height="40"> |
+| sm_90 | Sophie Wiegenlied (Ponyo) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_90M.jpg" height="40"> |
+| sm_89 | Azar (Torzai) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_89M.jpg" height="40"> |
 | sm_88 | Alderwin (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_88M.jpg" height="40"> |
 | sm_87 | Ransell (Redron) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_87M.jpg" height="40"> |
 | sm_86 | Delor Kensbane (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_86M.jpg" height="40"> |

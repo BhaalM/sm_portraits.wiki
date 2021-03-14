@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_95 | Ithan (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_95M.jpg" height="40"> |
+| sm_94 | Celolawyn (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_94M.jpg" height="40"> |
 | sm_93 | Jeredie (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_93M.jpg" height="40"> |
 | sm_92 | Frànsico (Kurwen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_92M.jpg" height="40"> |
 | sm_91 | Mariam (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_91M.jpg" height="40"> |

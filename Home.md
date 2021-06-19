@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_100 | Meralibesta (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_100M.jpg" height="40"> |
+| sm_99 | Dam (Itranos) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_99M.jpg" height="40"> |
 | sm_98 | Talhoffer (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_98M.jpg" height="40"> |
 | sm_97 | Khorver Portarruina (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_97M.jpg" height="40"> |
 | sm_96 | Iona (lyre4974) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_96M.jpg" height="40"> |

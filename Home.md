@@ -2,6 +2,8 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_109 | Lavenza (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_109M.jpg" height="40"> |
+| sm_108 | Nin (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_108M.jpg" height="40"> |
 | sm_107 | Jareth Kane (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_107M.jpg" height="40"> |
 | sm_106 | Yonomen (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_106M.jpg" height="40"> |
 | sm_105 | Soros (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_105M.jpg" height="40"> |

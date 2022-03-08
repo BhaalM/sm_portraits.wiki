@@ -2,6 +2,7 @@ Pack de retratos empleados por jugadores de la Marca Argéntea
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_113 | Ludovico (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_113M.jpg" height="40"> |
 | sm_112 | Ashelia (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_112M.jpg" height="40"> |
 | sm_111 | Zerbiala (Erednor) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_111M.jpg" height="40"> |
 | sm_110 | Sentis (Cloudiar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_110M.jpg" height="40"> |

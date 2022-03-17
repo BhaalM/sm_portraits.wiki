@@ -1,4 +1,6 @@
-Pack de retratos empleados por jugadores de la Marca Argéntea
+Pack de retratos empleados por jugadores de la Marca Argéntea.
+
+Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retratos libres]]
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 

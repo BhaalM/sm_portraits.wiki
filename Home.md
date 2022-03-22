@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_115 | Enmascarado (Kurwen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_115M.jpg" height="40"> |
 | sm_114 | Melakhas (Kurwen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_114M.jpg" height="40"> |
 | sm_113 | Ludovico (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_113M.jpg" height="40"> |
 | sm_112 | Ashelia (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_112M.jpg" height="40"> |

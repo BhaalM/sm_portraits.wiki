@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_118 | Marappi (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_118M.jpg" height="40"> |
 | sm_117 | Cyrus (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_117M.jpg" height="40"> |
 | sm_116 | Dahya (Adamnath) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_116M.jpg" height="40"> |
 | sm_115 | Enmascarado (Kurwen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_115M.jpg" height="40"> |

@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_124 | Scatha (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_124M.jpg" height="40"> |
+| sm_123 | Neri (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_123M.jpg" height="40"> |
+| sm_122 | Rell (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_122M.jpg" height="40"> |
 | sm_121 | Sara Wolf (Softvelvet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_121M.jpg" height="40"> |
 | sm_120 | Katya Menteagil (Softvelvet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_120M.jpg" height="40"> |
 | sm_119 | Rolan (Wirender) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_119M.jpg" height="40"> |

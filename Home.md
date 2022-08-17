@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_125 | Pack Starrow (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_125M.jpg" height="40"> |
 | sm_124 | Scatha (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_124M.jpg" height="40"> |
 | sm_123 | Neri (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_123M.jpg" height="40"> |
 | sm_122 | Rell (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_122M.jpg" height="40"> |

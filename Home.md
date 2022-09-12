@@ -4,6 +4,10 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_129 | Cathan (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_129M.jpg" height="40"> |
+| sm_128 | Rel (Gardus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_128M.jpg" height="40"> |
+| sm_127 | Zaderi (Gardus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_127M.jpg" height="40"> |
+| sm_126 | Dure (Gardus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_126M.jpg" height="40"> |
 | sm_125 | Pack Starrow (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_125M.jpg" height="40"> |
 | sm_124 | Scatha (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_124M.jpg" height="40"> |
 | sm_123 | Neri (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_123M.jpg" height="40"> |

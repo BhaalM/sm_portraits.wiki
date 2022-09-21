@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_131 | Vardamir (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_131M.jpg" height="40"> |
+| sm_130 | Espina (Aku) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_130M.jpg" height="40"> |
 | sm_129 | Cathan (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_129M.jpg" height="40"> |
 | sm_128 | Rel (Alliranthe) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_128M.jpg" height="40"> |
 | sm_127 | Zaderi (Gardus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_127M.jpg" height="40"> |

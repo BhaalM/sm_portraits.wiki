@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_134 | Drakejar (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_134M.jpg" height="40"> |
+| sm_133 | Troy (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_133M.jpg" height="40"> |
+| sm_132 | Esnea (Lajarriak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_132M.jpg" height="40"> |
 | sm_131 | Vardamir (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_131M.jpg" height="40"> |
 | sm_130 | Espina (Aku) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_130M.jpg" height="40"> |
 | sm_129 | Cathan (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_129M.jpg" height="40"> |

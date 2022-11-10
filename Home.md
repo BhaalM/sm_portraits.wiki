@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_138 | Kathia (CondeCrapula) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_138M.jpg" height="40"> |
 | sm_137 | Eolas (Daro) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_137M.jpg" height="40"> |
 | sm_136 | Zylah (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_136M.jpg" height="40"> |
 | sm_135 | Alzhaja (Gardus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_135M.jpg" height="40"> |

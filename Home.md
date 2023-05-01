@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_141 | Shana (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_141M.jpg" height="40"> |
 | sm_140 | Eowomylithrar (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_140M.jpg" height="40"> |
 | sm_139 | Judith (Zai) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_139M.jpg" height="40"> |
 | sm_138 | Kathia (CondeCrapula) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_138M.jpg" height="40"> |

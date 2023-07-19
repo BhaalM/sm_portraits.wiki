@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_145 | Erika (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_145M.jpg" height="40"> |
 | sm_144 | Ars (Franchy) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_144M.jpg" height="40"> |
 | sm_143 | Aderwyn (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_143M.jpg" height="40"> |
 | sm_142 | Pim (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_142M.jpg" height="40"> |

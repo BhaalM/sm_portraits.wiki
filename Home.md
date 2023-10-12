@@ -5,7 +5,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
 | sm_149 | Ygritte del Verde (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_149M.jpg" height="40"> |
-| sm_148 | Arsys (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_149M.jpg" height="40"> |
+| sm_148 | Arsys (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_148M.jpg" height="40"> |
 | sm_147 | Elthair (Writter) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_147M.jpg" height="40"> |
 | sm_146 | Earyll (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_146M.jpg" height="40"> |
 | sm_145 | Erika (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_145M.jpg" height="40"> |

@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_151 | Kethcael (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_151M.jpg" height="40"> |
+| sm_150 | Sthrall (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_150M.jpg" height="40"> |
 | sm_149 | Ygritte del Verde (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_149M.jpg" height="40"> |
 | sm_148 | Arsys (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_148M.jpg" height="40"> |
 | sm_147 | Elthair (Writter) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_147M.jpg" height="40"> |

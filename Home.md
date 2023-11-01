@@ -4,6 +4,10 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_155 | Hombre pantera (Tellhar) <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_155M.jpg" height="40"> |
+| sm_154 | Sven (Tellhar) <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_154M.jpg" height="40"> |
+| sm_153 | Hartell Blake (Tellhar) <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_153M.jpg" height="40"> |
+| sm_152 | Ceres VIctoria (Dikaios)  <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_152M.jpg" height="40"> |
 | sm_151 | Kethcael (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_151M.jpg" height="40"> |
 | sm_150 | Sthrall (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_150M.jpg" height="40"> |
 | sm_149 | Ygritte del Verde (Ktran) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_149M.jpg" height="40"> |

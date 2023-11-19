@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_157 | Anya (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_157M.jpg" height="40"> |
 | sm_156 | Melbrimar (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_156M.jpg" height="40"> |
 | sm_155 | Hombre pantera (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_155M.jpg" height="40"> |
 | sm_154 | Sven (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_154M.jpg" height="40"> |

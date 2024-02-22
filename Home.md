@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_161 | Trisviel (Braxle) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_161M.jpg" height="40"> |
 | sm_160 | Gwynt Rhydd (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_160M.jpg" height="40"> |
 | sm_159 | Elrith Cys'varine (Bladdes) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_159M.jpg" height="40"> |
 | sm_158 | Dallyah (Bladdes) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_158M.jpg" height="40"> |

@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_167 | ???? (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_167M.jpg" height="40"> |
 | sm_166 | ???? (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_166M.jpg" height="40"> |
 | sm_165 | Roselyn (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_165M.jpg" height="40"> |
 | sm_164 | Zeke Mark (PonyAmistoso) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_164M.jpg" height="40"> |

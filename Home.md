@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_171 | Sunak Rednak (Gunak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_171M.jpg" height="40"> |
+| sm_170 | Anirion (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_170M.jpg" height="40"> |
 | sm_169 | Newelish (Bott) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_169M.jpg" height="40"> |
 | sm_168 | Zaiba Miyamoto (Braxle) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_168M.jpg" height="40"> |
 | sm_167 | ???? (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_167M.jpg" height="40"> |

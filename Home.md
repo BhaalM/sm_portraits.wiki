@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_174 | Ryusake (PJ-Perkinson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_174M.jpg" height="40"> 
+| sm_173 | Monkë Chambeador (Dikaios) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_173M.jpg" height="40"> |
 | sm_172 | Cantrell (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_172M.jpg" height="40"> |
 | sm_171 | Sunak Rednak (Gunak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_171M.jpg" height="40"> |
 | sm_170 | Anirion (Cyrus) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_170M.jpg" height="40"> |

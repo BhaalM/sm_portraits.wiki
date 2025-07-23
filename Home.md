@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_176 | Yuale (Jose-G-C) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_176M.jpg" height="40"> 
 | sm_175 | Arien (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_175M.jpg" height="40"> 
 | sm_174 | Ryusake (PJ-Perkinson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_174M.jpg" height="40"> 
 | sm_173 | Monkë Chambeador (Dikaios) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_173M.jpg" height="40"> |

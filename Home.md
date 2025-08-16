@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_182 | Lumina (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_182M.jpg" height="40"> 
 | sm_181 | Emma (Filoscuro) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_181M.jpg" height="40"> 
 | sm_180 | Nodin (eXor79) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_180M.jpg" height="40"> 
 | sm_179 | Alenior Valmorning (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_179M.jpg" height="40"> 

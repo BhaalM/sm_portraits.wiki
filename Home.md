@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_186 | Warwick (Lajarriak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_186M.jpg" height="40"> 
+| sm_185 | Esnea (Lajarriak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_185M.jpg" height="40"> 
 | sm_184 | Azram Azkul (Miraak Vivek) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_184M.jpg" height="40"> 
 | sm_183 | Viejo Pimpollo (Lajarriak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_183M.jpg" height="40"> 
 | sm_182 | Lumina (Rodenet) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_182M.jpg" height="40"> 

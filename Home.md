@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_190 | Noriko Iwatsumi (Fuegoensueño) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_190M.jpg" height="40"> 
+| sm_189 | Elyssira (Varina) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_189M.jpg" height="40"> 
 | sm_188 | Nivra (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_188M.jpg" height="40"> 
 | sm_187 | Mirelle (Filoscuro) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_187M.jpg" height="40"> 
 | sm_186 | Warwick (Lajarriak) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_186M.jpg" height="40"> 

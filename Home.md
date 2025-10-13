@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: | 
+| sm_193 | Standrik (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_193M.jpg" height="40"> 
+| sm_192 | Erick Willendt (Orphen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_192M.jpg" height="40"> 
+| sm_191 | Nix (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_191M.jpg" height="40"> 
 | sm_190 | Noriko Iwatsumi (Fuegoensueño) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_190M.jpg" height="40"> 
 | sm_189 | Elyssira (Varina) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_189M.jpg" height="40"> 
 | sm_188 | Nivra (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_188M.jpg" height="40"> 

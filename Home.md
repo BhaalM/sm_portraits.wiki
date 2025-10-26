@@ -3,7 +3,13 @@ Pack de retratos empleados por jugadores de la Marca Argéntea.
 Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retratos libres]]
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
-| :---: | :---: | :---: | 
+| :---: | :---: | :---: |
+| sm_199 | Grendival Tanneheim (Torzai) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_199M.jpg" height="40"> 
+| sm_198 | Thurgram Strongfront (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_198M.jpg" height="40"> 
+| sm_197 | Eliavel (Meivel) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_197M.jpg" height="40"> 
+| sm_196 | Alexandra Blackquill (Kira) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_196M.jpg" height="40"> 
+| sm_195 | Rya (Malaventura) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_195M.jpg" height="40"> 
+| sm_194 | Logan (Manny_LoneWolf) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_194M.jpg" height="40"> 
 | sm_193 | Standrik (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_193M.jpg" height="40"> 
 | sm_192 | Erick Willendt (Orphen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_192M.jpg" height="40"> 
 | sm_191 | Nix (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_191M.jpg" height="40"> 

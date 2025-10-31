@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_202 | Mel (Malaventura) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_202M.jpg" height="40"> 
+| sm_201 | Ishal (Tada) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_201M.jpg" height="40"> 
+| sm_200 | Mico (exor79) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_200M.jpg" height="40"> 
 | sm_199 | Grendival Tanneheim (Torzai) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_199M.jpg" height="40"> 
 | sm_198 | Thurgram Strongfront (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_198M.jpg" height="40"> 
 | sm_197 | Eliavel (Meivel) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_197M.jpg" height="40"> 

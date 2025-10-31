@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_205 | Haldrian (Ser Pato) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_205M.jpg" height="40"> 
+| sm_204 | Elienne (Ser Pato) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_204M.jpg" height="40"> 
+| sm_203 | Seldarion (Ser Pato) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_203M.jpg" height="40"> 
 | sm_202 | Mel (Malaventura) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_202M.jpg" height="40"> 
 | sm_201 | Ishal (Tada) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_201M.jpg" height="40"> 
 | sm_200 | Mico (exor79) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_200M.jpg" height="40"> 

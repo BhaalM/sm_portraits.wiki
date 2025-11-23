@@ -4,6 +4,12 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+
+| sm_210 | Elyssara Veynrass (Kira) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_210M.jpg" height="40"> 
+| sm_209 | Thyssara (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_209M.jpg" height="40"> 
+| sm_208 | Thalan (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_208M.jpg" height="40"> 
+| sm_207 | Aelaren (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_207M.jpg" height="40"> 
+| sm_206 | Kai-Ren (Tellhar) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_206M.jpg" height="40"> 
 | sm_205 | Haldrian (Ser Pato) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_205M.jpg" height="40"> 
 | sm_204 | Elienne (Ser Pato) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_204M.jpg" height="40"> 
 | sm_203 | Seldarion (Ser Pato) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_203M.jpg" height="40"> 

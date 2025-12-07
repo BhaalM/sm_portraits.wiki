@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_217 | Trixie (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_217M.jpg" height="40">
+| sm_216 | Ariadne (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_216M.jpg" height="40">
 | sm_215 | Euridice (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_215M.jpg" height="40">
 | sm_214 | Talis (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_214M.jpg" height="40">
 | sm_213 | Zelda (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_213M.jpg" height="40"> 

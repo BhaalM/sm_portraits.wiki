@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_214 | Talis (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_214M.jpg" height="40">
 | sm_213 | Zelda (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_213M.jpg" height="40"> 
 | sm_212 | Apo (Sirjuanky) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_212M.jpg" height="40"> 
 | sm_211 | Seraphin Delarth (Craia) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_211M.jpg" height="40"> 

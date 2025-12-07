@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_224 | Tiberias (Tiberias) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_224M.jpg" height="40"> 
 | sm_223 | Sebastian (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_223M.jpg" height="40"> 
 | sm_222 | Reise Walker (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_222M.jpg" height="40"> 
 | sm_221 | Anager (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_221M.jpg" height="40"> 

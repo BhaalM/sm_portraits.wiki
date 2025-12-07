@@ -4,6 +4,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_218 | Joran Hartwell (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_218M.jpg" height="40"> 
 | sm_217 | Trixie (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_217M.jpg" height="40">
 | sm_216 | Ariadne (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_216M.jpg" height="40">
 | sm_215 | Euridice (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_215M.jpg" height="40">

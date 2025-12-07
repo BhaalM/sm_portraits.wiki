@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_212 | Apo (Sirjuanky) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_212M.jpg" height="40"> 
+| sm_211 | Seraphin Delarth (Craia) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_211M.jpg" height="40"> 
 | sm_210 | Elyssara Veynrass (Kira) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_210M.jpg" height="40"> 
 | sm_209 | Thyssara (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_209M.jpg" height="40"> 
 | sm_208 | Thalan (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_208M.jpg" height="40"> 

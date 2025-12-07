@@ -4,6 +4,10 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_222 | Reise Walker (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_222M.jpg" height="40"> 
+| sm_221 | Anager (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_221M.jpg" height="40"> 
+| sm_220 | Alud (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_220M.jpg" height="40"> 
+| sm_219 | Vorgath (LonePath) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_219M.jpg" height="40"> 
 | sm_218 | Joran Hartwell (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_218M.jpg" height="40"> 
 | sm_217 | Trixie (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_217M.jpg" height="40">
 | sm_216 | Ariadne (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_216M.jpg" height="40">

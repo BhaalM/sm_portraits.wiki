@@ -4,6 +4,15 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_235 | Marro Milachaques (GrumpyGarbanzo) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_235M.jpg" height="40">
+| sm_234 | Calythra (Varina) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_234M.jpg" height="40">
+| sm_233 | Elowen (ElectroGamer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_233M.jpg" height="40">
+| sm_232 | Silas (ElectroGamer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_232M.jpg" height="40">
+| sm_231 | Meleksima (Idril) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_231M.jpg" height="40">
+| sm_230 | Xylas (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_230M.jpg" height="40"> 
+| sm_229 | Magnus (Beiderjl) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_229M.jpg" height="40"> 
+| sm_228 | Samarah (Jose-G-C) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_228M.jpg" height="40"> 
+| sm_227 | Wilziber (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_227M.jpg" height="40"> 
 | sm_226 | Dori RimaAlegre (Mistres) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_226M.jpg" height="40"> 
 | sm_225 | Lapizlázuli (Sirem) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_225M.jpg" height="40"> 
 | sm_224 | Tiberias (Tiberias) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_224M.jpg" height="40"> 

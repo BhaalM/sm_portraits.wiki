@@ -4,6 +4,17 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_246 | Calantys (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_246M.jpg" height="40">
+| sm_245 | Mara (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_245M.jpg" height="40">
+| sm_244 | Caleth (Afilad0) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_244M.jpg" height="40">
+| sm_243 | Krona (Craia) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_243M.jpg" height="40">
+| sm_242 | Hignar (Craia) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_242M.jpg" height="40">
+| sm_241 | Rosendhun (Craia) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_241M.jpg" height="40">
+| sm_240 | Yrsa Garra Azul (XLady) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_240M.jpg" height="40">
+| sm_239 | Lucerian (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_239M.jpg" height="40">
+| sm_238 | Feyreen (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_238M.jpg" height="40">
+| sm_237 | Howleen (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_237M.jpg" height="40">
+| sm_236 | Maya (LazyBorb) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_236M.jpg" height="40">
 | sm_235 | Marro Milachaques (GrumpyGarbanzo) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_235M.jpg" height="40">
 | sm_234 | Calythra (Varina) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_234M.jpg" height="40">
 | sm_233 | Elowen (ElectroGamer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_233M.jpg" height="40">
@@ -13,7 +24,7 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 | sm_229 | Magnus (Beiderjl) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_229M.jpg" height="40"> 
 | sm_228 | Samarah (Jose-G-C) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_228M.jpg" height="40"> 
 | sm_227 | Wilziber (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_227M.jpg" height="40"> 
-| sm_226 | Dori RimaAlegre (Mistres) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_226M.jpg" height="40"> 
+| sm_226 | Dori RimaAlegre (XLady) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_226M.jpg" height="40"> 
 | sm_225 | Lapizlázuli (Sirem) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_225M.jpg" height="40"> 
 | sm_224 | Tiberias (Tiberias) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_224M.jpg" height="40"> 
 | sm_223 | Sebastian (seba172) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_223M.jpg" height="40"> 

@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_249 | Akuni (Aroa) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_249M.jpg" height="40">
+| sm_248 | Brek (felpaman) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_248M.jpg" height="40">
+| sm_247 | Delia K'Noth (reader) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_247M.jpg" height="40">
 | sm_246 | Calantys (Daan) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_246M.jpg" height="40">
 | sm_245 | Mara (Akibasha) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_245M.jpg" height="40">
 | sm_244 | Caleth (Afilad0) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_244M.jpg" height="40">

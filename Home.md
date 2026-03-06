@@ -4,6 +4,10 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_253 | Nahara del Caldero Viejo (Reader) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_253M.jpg" height="40">
+| sm_252 | Naer (Warnosfer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_252M.jpg" height="40">
+| sm_251 | Kral (Aroa Sora) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_251M.jpg" height="40">
+| sm_250 | Dorn (Afilado) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_250M.jpg" height="40">
 | sm_249 | Akuni (Aroa) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_249M.jpg" height="40">
 | sm_248 | Brek (felpaman) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_248M.jpg" height="40">
 | sm_247 | Delia K'Noth (reader) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_247M.jpg" height="40">

@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_255 | Merplip (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_255M.jpg" height="40">
+| sm_254 | Fentharen Sunwalker (Ryu Bloodmoon) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_254M.jpg" height="40">
 | sm_253 | Nahara del Caldero Viejo (Reader) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_253M.jpg" height="40">
 | sm_252 | Naer (Warnosfer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_252M.jpg" height="40">
 | sm_251 | Kral (Aroa Sora) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_251M.jpg" height="40">

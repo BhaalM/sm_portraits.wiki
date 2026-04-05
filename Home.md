@@ -4,6 +4,8 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_258 | Kilyne (Alika) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_258M.jpg" height="40">
+| sm_257 | Cassian Mordrake (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_257M.jpg" height="40">
 | sm_256 | Tal (Tanis H Anderson) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_256M.jpg" height="40">
 | sm_255 | Merplip (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_255M.jpg" height="40">
 | sm_254 | Fentharen Sunwalker (Ryu Bloodmoon) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_254M.jpg" height="40">

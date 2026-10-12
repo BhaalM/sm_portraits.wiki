@@ -4,6 +4,11 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_264 | Naivara (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_264M.jpg" height="40">
+| sm_263 | Linetta Welm (Conde Crapula) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_263M.jpg" height="40">
+| sm_262 | Lukam Chaet (Warnosfer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_262M.jpg" height="40">
+| sm_261 | Syoban (Syoban) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_261M.jpg" height="40">
+| sm_260 | Aroa (Aroa) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_260M.jpg" height="40">
 | sm_259 | Ryu (Ryu Bloodmoon) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_259M.jpg" height="40">
 | sm_258 | Kilyne (Alika) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_258M.jpg" height="40">
 | sm_257 | Cassian Mordrake (Rokhen) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_257M.jpg" height="40">

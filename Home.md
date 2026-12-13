@@ -4,6 +4,9 @@ Puedes consultar los retratos que actualmente se encuentran libres aquí: [[Retr
 
 | Nombre del portrait | PJ (Cuenta) | Preview |
 | :---: | :---: | :---: |
+| sm_267 | Yärta Rompehielos (Kainene) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_267M.jpg" height="40">
+| sm_266 | Williams (Tiberias) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_266M.jpg" height="40">
+| sm_265 | Tiberias (Tiberias) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_265M.jpg" height="40">
 | sm_264 | Naivara (Denox) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_264M.jpg" height="40">
 | sm_263 | Linetta Welm (Conde Crapula) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_263M.jpg" height="40">
 | sm_262 | Lukam Chaet (Warnosfer) | <img src="https://github.com/BhaalM/sm_portraits/blob/master/preview/sm_262M.jpg" height="40">
